@@ -32,3 +32,11 @@ Open the project in Unity **6000.3.29f1** with Unity Hub (Add project from disk)
 - Build Windows / Build macOS / Build Linux
 
 Everything (park, characters, sounds, UI) is generated at runtime from code in `Assets/Scripts`.
+
+## Play in a web browser
+
+1. In Unity Hub, add the **Web Build Support** module to this Unity version (Installs, the gear icon, Add modules).
+2. Open the project and choose **Newtons Playground > Build Web (browser)**. The build goes to `Builds/Web/NewtonsPlayground`.
+3. Upload that folder to any static host: GitHub Pages, itch.io (zip the folder and mark it as playable in the browser) or a plain web server. Open `index.html` through the host, not from your computer, because browsers block the game files when opened as a local file.
+
+Works in current Chrome, Edge, Firefox and Safari on computers, and in mobile browsers. Without a phone gyroscope in the browser, you drag to look around. Cardboard mode works best in the phone app builds.
